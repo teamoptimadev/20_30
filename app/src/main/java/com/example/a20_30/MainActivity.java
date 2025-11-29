@@ -14,8 +14,8 @@ public class MainActivity extends AppCompatActivity {
     TextView textDetails;
 
     String[] names = {"Mahesha","Rahul", "Neha", "Arjun", "Priya"};
-    String[] phones = {"9876543210", "9123456780", "9988776655", "9001122334"};
-    String[] emails = {"rahul@mail.com", "neha@mail.com", "arjun@mail.com", "priya@mail.com"};
+    String[] phones = {"9123456780","9876543210", "9123456780", "9988776655", "9001122334"};
+    String[] emails = {"mahesha@gmail.com","rahul@mail.com", "neha@mail.com", "arjun@mail.com", "priya@mail.com"};
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
